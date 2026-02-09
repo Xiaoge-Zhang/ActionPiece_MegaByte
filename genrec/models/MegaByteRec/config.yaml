@@ -1,0 +1,14 @@
+pad_id: 0
+max_item_seq_len: 64
+
+# megabyte structure (global_len=16, patch_len=4 => total 64)
+max_seq_len: [8, 8]
+dim: [256, 128]
+depth: [4, 4]
+heads: 8
+dim_head: 64
+dropout: 0.05
+
+# keep evaluator compatible
+n_inference_ensemble: -1
+num_beams: 1
